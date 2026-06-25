@@ -1,0 +1,6 @@
+{
+  "name": "Billing and Inventory System",
+  "description": "An interactive, high-fidelity retail billing, point-of-sale (POS), and inventory management system based on SQLite schema models, featuring dashboard analytics and dynamic receipt generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
